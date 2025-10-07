@@ -1,0 +1,178 @@
+/*  COLOR THEME  */
+:root {
+  --primary: #4a90e2;
+  --background: #faf9f6;
+  --text: #333;
+  --card-bg: #fff;
+  --border: #e0e0e0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+  background-color: var(--background);
+  scroll-behavior: smooth;
+}
+
+/*  NAVBAR  */
+.navbar {
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+}
+.navbar-brand {
+  color: var(--primary) !important;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+.nav-link {
+  color: var(--text) !important;
+  font-weight: 400;
+}
+.nav-link:hover {
+  color: var(--primary) !important;
+  background: #f0f4fa;
+  border-radius: 4px;
+}
+
+/*  HERO SECTION */
+.hero {
+  height: 70vh;
+  background: url("assets/images/yasin.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.35);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  background: var(--card-bg);
+  padding: 2rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.04);
+}
+.btn-primary {
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background-color: #357abd;
+}
+
+/*  DESTINATIONS  */
+section h2 {
+  color: var(--primary);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+  transition: box-shadow 0.2s;
+}
+.card:hover {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+}
+
+/*  TOURS  */
+.accordion-button:not(.collapsed) {
+  color: var(--primary);
+  background-color: #f0f4fa;
+  font-weight: 500;
+}
+
+/*  CONTACT  */
+form .form-control {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #f7f7f7;
+}
+form .form-control:focus {
+  border-color: var(--primary);
+  box-shadow: none;
+}
+
+/*  FOOTER  */
+footer {
+  background-color: #f0f4fa;
+  color: var(--text);
+  border-top: 1px solid var(--border);
+}
+footer a {
+  color: var(--primary);
+  text-decoration: none;
+}
+footer a:hover {
+  color: #357abd;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .hero {
+    height: 50vh;
+    padding: 2rem 0;
+  }
+  .hero-content {
+    padding: 1.5rem 1rem;
+  }
+  .card {
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    height: 40vh;
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-content {
+    padding: 1rem 0.5rem;
+  }
+  .card {
+    margin-bottom: 1rem;
+  }
+  .footer {
+    font-size: 0.95rem;
+  }
+  section h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero {
+    height: 30vh;
+  }
+  .hero-content {
+    padding: 0.5rem;
+    font-size: 1rem;
+  }
+  .card {
+    margin-bottom: 0.5rem;
+  }
+  .footer {
+    font-size: 0.9rem;
+  }
+}
+
+/* Contact section iframe responsive */
+#contact iframe {
+  min-height: 250px;
+  border-radius: 10px;
+}
